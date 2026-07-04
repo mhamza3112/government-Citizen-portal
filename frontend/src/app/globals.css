@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --kp-green-50: #f0fdf4;
+    --kp-green-100: #dcfce7;
+    --kp-green-600: #16a34a;
+    --kp-green-700: #15803d;
+    --kp-green-800: #166534;
+    --kp-green-900: #14532d;
+    
+    --kp-gold-50: #fffbeb;
+    --kp-gold-100: #fef3c7;
+    --kp-gold-500: #f59e0b;
+    --kp-gold-600: #d97706;
+    --kp-gold-700: #b45309;
+    
+    --slate-50: #f8fafc;
+    --slate-100: #f1f5f9;
+    --slate-200: #e2e8f0;
+    --slate-800: #1e293b;
+    --slate-900: #0f172a;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Background Gradients */
+.bg-kp-gradient {
+  background: linear-gradient(135deg, var(--kp-green-900) 0%, #064e3b 100%);
+}
+
+.bg-kp-radial {
+  background: radial-gradient(circle at top left, var(--kp-green-800) 0%, var(--slate-900) 100%);
+}
+
+.border-gold-glow {
+  box-shadow: 0 0 10px rgba(217, 119, 6, 0.15);
+}
+
+/* Micro-animations */
+.hover-lift {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Timeline specific styles */
+.timeline-line {
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--slate-200);
+}
